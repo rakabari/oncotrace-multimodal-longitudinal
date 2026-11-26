@@ -1,0 +1,3 @@
+treatment_arm,patients,median_age,response_evaluable,response_rate,molecular_evaluable,molecular_response_rate,pfs_events,grade_3plus_rate
+IO + chemotherapy,176,61.5,173,0.3988439306358382,155,0.18064516129032257,124,0.23863636363636365
+IO monotherapy,184,64.0,178,0.2640449438202247,146,0.0684931506849315,140,0.10869565217391304

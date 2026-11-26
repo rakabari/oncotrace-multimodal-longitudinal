@@ -1,0 +1,28 @@
+model,feature,coefficient
+Baseline,numeric__age,-0.2839466824841044
+Baseline,numeric__ecog,-0.38093530709937273
+Baseline,numeric__pdl1_percent,0.4034347673132179
+Baseline,numeric__tmb_mut_per_mb,0.22406468334705598
+Baseline,numeric__KRAS,0.18416416395319302
+Baseline,numeric__STK11,-0.4428305401857011
+Baseline,numeric__KEAP1,-0.21117400323777846
+Baseline,numeric__TP53,0.2256145141142151
+Baseline,numeric__ctdna_vaf_w0,0.3185982695545333
+Baseline,numeric__il6_pg_ml_w0,-0.13898017159734963
+Baseline,numeric__ifng_pg_ml_w0,-0.12335913627034371
+Baseline,arm__treatment_arm_IO monotherapy,-0.33409817672635095
+Baseline + molecular,numeric__age,-0.3188345225986639
+Baseline + molecular,numeric__ecog,-0.35338289718203525
+Baseline + molecular,numeric__pdl1_percent,0.0346185236131121
+Baseline + molecular,numeric__tmb_mut_per_mb,0.20307366322414103
+Baseline + molecular,numeric__KRAS,0.2989916241853301
+Baseline + molecular,numeric__STK11,-0.4714264384279381
+Baseline + molecular,numeric__KEAP1,-0.12912763076232175
+Baseline + molecular,numeric__TP53,0.31912500566545
+Baseline + molecular,numeric__ctdna_vaf_w0,0.28931162317835407
+Baseline + molecular,numeric__il6_pg_ml_w0,-0.13732563442292173
+Baseline + molecular,numeric__ifng_pg_ml_w0,0.052322097664577065
+Baseline + molecular,numeric__ctdna_vaf_log2_change_w3,-1.075715007890067
+Baseline + molecular,numeric__il6_pg_ml_log2_change_w3,-0.44288803518752307
+Baseline + molecular,numeric__ifng_pg_ml_log2_change_w3,0.4356819671465316
+Baseline + molecular,arm__treatment_arm_IO monotherapy,-0.0865087758102105

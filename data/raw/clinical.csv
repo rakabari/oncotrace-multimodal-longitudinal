@@ -1,0 +1,361 @@
+patient_id,age,sex,smoking_history,ecog,treatment_arm,pfs_days,pfs_event,adverse_event_grade,discontinuation
+OT-0001,54,Male,Former,1,IO monotherapy,33.15,1,1,0
+OT-0002,73,Female,Former,1,IO + chemotherapy,169.23,1,3,1
+OT-0003,68,Male,Former,1,IO + chemotherapy,275.28,0,2,0
+OT-0004,52,Female,Former,1,IO monotherapy,195.39,1,1,0
+OT-0005,79,Female,Former,1,IO monotherapy,11.48,1,0,0
+OT-0006,84,Female,Never,1,IO + chemotherapy,59.66,1,2,0
+OT-0007,68,Female,Current,2,IO monotherapy,28.1,1,0,0
+OT-0008,51,Male,Former,0,IO + chemotherapy,335.79,0,1,0
+OT-0009,82,Male,Former,0,IO monotherapy,366.77,0,2,0
+OT-0010,52,Male,Never,0,IO monotherapy,309.98,1,3,0
+OT-0011,60,Male,Former,2,IO + chemotherapy,36.8,1,0,1
+OT-0012,78,Female,Current,1,IO + chemotherapy,196.0,1,2,0
+OT-0013,64,Female,Never,1,IO + chemotherapy,286.9,1,1,1
+OT-0014,52,Female,Never,1,IO + chemotherapy,508.96,0,0,0
+OT-0015,45,Male,Never,2,IO + chemotherapy,4.47,1,2,0
+OT-0016,57,Female,Former,0,IO + chemotherapy,222.89,1,2,1
+OT-0017,70,Female,Current,1,IO + chemotherapy,282.37,0,4,0
+OT-0018,72,Male,Former,1,IO monotherapy,13.69,1,0,0
+OT-0019,51,Male,Former,0,IO + chemotherapy,92.31,1,2,0
+OT-0020,48,Male,Former,1,IO monotherapy,542.89,1,0,0
+OT-0021,72,Female,Former,1,IO + chemotherapy,206.68,1,1,1
+OT-0022,48,Male,Former,1,IO monotherapy,497.33,0,0,0
+OT-0023,44,Male,Former,1,IO monotherapy,173.9,1,4,0
+OT-0024,62,Female,Former,0,IO + chemotherapy,331.87,0,2,0
+OT-0025,66,Male,Former,0,IO + chemotherapy,122.21,1,3,0
+OT-0026,52,Male,Former,0,IO + chemotherapy,243.93,0,4,0
+OT-0027,51,Female,Former,0,IO monotherapy,432.23,1,3,0
+OT-0028,52,Female,Current,1,IO + chemotherapy,389.9,0,1,0
+OT-0029,56,Female,Former,1,IO + chemotherapy,111.36,1,2,1
+OT-0030,42,Male,Former,0,IO monotherapy,281.22,0,1,0
+OT-0031,42,Female,Never,1,IO monotherapy,10.0,1,1,0
+OT-0032,57,Male,Current,1,IO monotherapy,67.47,1,1,0
+OT-0033,42,Male,Former,1,IO monotherapy,257.04,1,1,0
+OT-0034,55,Female,Former,2,IO + chemotherapy,231.36,0,1,1
+OT-0035,66,Male,Never,1,IO + chemotherapy,84.02,1,0,0
+OT-0036,43,Male,Former,1,IO monotherapy,20.84,1,0,0
+OT-0037,68,Male,Former,0,IO + chemotherapy,102.38,1,4,0
+OT-0038,68,Female,Former,1,IO + chemotherapy,271.72,0,2,0
+OT-0039,66,Female,Former,2,IO monotherapy,7.78,1,3,0
+OT-0040,68,Male,Current,1,IO + chemotherapy,15.13,1,1,1
+OT-0041,76,Female,Former,1,IO monotherapy,217.5,1,0,0
+OT-0042,45,Female,Former,1,IO + chemotherapy,333.2,0,3,0
+OT-0043,49,Male,Former,1,IO + chemotherapy,216.19,1,4,0
+OT-0044,55,Female,Current,1,IO monotherapy,484.8,0,4,0
+OT-0045,71,Male,Current,1,IO monotherapy,204.93,0,2,0
+OT-0046,79,Female,Former,2,IO + chemotherapy,90.57,1,0,0
+OT-0047,81,Female,Former,1,IO monotherapy,237.4,1,2,0
+OT-0048,67,Female,Former,0,IO + chemotherapy,262.65,0,3,0
+OT-0049,59,Female,Current,1,IO + chemotherapy,111.22,1,3,1
+OT-0050,59,Female,Former,0,IO + chemotherapy,274.31,0,3,1
+OT-0051,44,Female,Never,0,IO + chemotherapy,180.44,0,2,1
+OT-0052,61,Female,Never,0,IO monotherapy,402.67,0,2,0
+OT-0053,64,Male,Current,1,IO monotherapy,198.31,0,1,0
+OT-0054,50,Male,Current,0,IO monotherapy,308.28,0,0,0
+OT-0055,75,Female,Current,0,IO monotherapy,197.52,1,1,0
+OT-0056,76,Female,Former,0,IO monotherapy,441.32,1,3,0
+OT-0057,54,Female,Former,1,IO + chemotherapy,13.66,1,1,0
+OT-0058,81,Female,Current,1,IO monotherapy,293.73,1,1,1
+OT-0059,46,Male,Former,0,IO + chemotherapy,397.94,0,3,1
+OT-0060,81,Male,Never,0,IO + chemotherapy,99.8,1,2,0
+OT-0061,75,Female,Current,1,IO + chemotherapy,81.89,1,0,0
+OT-0062,51,Male,Never,0,IO + chemotherapy,12.58,1,3,0
+OT-0063,69,Male,Former,1,IO monotherapy,238.49,0,1,0
+OT-0064,55,Female,Former,1,IO + chemotherapy,211.82,1,1,0
+OT-0065,76,Male,Former,2,IO monotherapy,137.24,1,3,1
+OT-0066,48,Female,Former,0,IO monotherapy,282.19,1,0,0
+OT-0067,52,Male,Former,1,IO + chemotherapy,66.65,1,3,0
+OT-0068,55,Male,Former,0,IO monotherapy,449.92,0,0,0
+OT-0069,50,Female,Current,2,IO monotherapy,92.76,1,0,0
+OT-0070,56,Male,Former,2,IO monotherapy,498.92,1,2,0
+OT-0071,67,Male,Former,1,IO + chemotherapy,9.28,1,1,0
+OT-0072,69,Female,Former,1,IO monotherapy,78.38,1,1,0
+OT-0073,65,Female,Former,0,IO monotherapy,32.57,1,2,0
+OT-0074,50,Male,Former,1,IO monotherapy,51.3,1,0,0
+OT-0075,50,Female,Former,1,IO + chemotherapy,372.0,0,2,0
+OT-0076,81,Female,Never,0,IO monotherapy,40.71,1,0,0
+OT-0077,52,Male,Former,1,IO monotherapy,339.96,0,1,0
+OT-0078,46,Female,Former,1,IO monotherapy,158.29,1,0,0
+OT-0079,61,Male,Current,1,IO + chemotherapy,305.71,1,0,0
+OT-0080,42,Male,Former,1,IO + chemotherapy,254.03,0,0,0
+OT-0081,56,Male,Former,1,IO + chemotherapy,93.48,1,2,0
+OT-0082,78,Male,Current,1,IO monotherapy,196.41,0,1,0
+OT-0083,53,Male,Former,0,IO monotherapy,25.79,1,0,0
+OT-0084,72,Male,Former,1,IO + chemotherapy,24.64,1,2,0
+OT-0085,63,Male,Former,0,IO + chemotherapy,173.18,1,1,1
+OT-0086,57,Female,Former,1,IO + chemotherapy,232.34,0,1,0
+OT-0087,70,Male,Former,1,IO monotherapy,242.22,0,1,0
+OT-0088,67,Female,Former,1,IO monotherapy,216.45,0,2,0
+OT-0089,55,Male,Never,0,IO + chemotherapy,591.08,0,1,0
+OT-0090,51,Female,Former,0,IO + chemotherapy,315.61,1,1,0
+OT-0091,81,Female,Former,1,IO monotherapy,191.84,1,2,0
+OT-0092,49,Female,Former,0,IO + chemotherapy,145.78,1,1,0
+OT-0093,83,Male,Never,0,IO + chemotherapy,1.93,1,0,0
+OT-0094,62,Female,Former,1,IO monotherapy,282.18,1,2,0
+OT-0095,84,Female,Former,1,IO + chemotherapy,343.5,0,2,0
+OT-0096,57,Male,Former,1,IO monotherapy,314.19,0,0,1
+OT-0097,66,Male,Former,1,IO monotherapy,209.92,1,1,0
+OT-0098,68,Male,Former,1,IO + chemotherapy,152.13,1,1,0
+OT-0099,56,Female,Current,0,IO + chemotherapy,264.47,1,1,0
+OT-0100,51,Male,Former,1,IO monotherapy,128.52,1,3,0
+OT-0101,64,Male,Former,2,IO + chemotherapy,294.94,0,1,0
+OT-0102,70,Female,Former,1,IO monotherapy,21.78,1,1,0
+OT-0103,53,Male,Former,1,IO + chemotherapy,103.79,1,1,1
+OT-0104,74,Female,Former,1,IO monotherapy,19.14,1,3,0
+OT-0105,69,Female,Former,1,IO + chemotherapy,3.5,1,2,0
+OT-0106,49,Male,Never,1,IO + chemotherapy,187.58,1,1,0
+OT-0107,82,Female,Current,1,IO + chemotherapy,116.84,1,1,0
+OT-0108,43,Female,Never,0,IO + chemotherapy,215.88,1,3,0
+OT-0109,70,Female,Former,0,IO monotherapy,8.44,1,1,0
+OT-0110,60,Male,Former,1,IO + chemotherapy,571.43,1,1,0
+OT-0111,70,Female,Former,0,IO monotherapy,20.56,1,0,0
+OT-0112,75,Female,Former,1,IO + chemotherapy,259.01,1,0,0
+OT-0113,71,Male,Never,1,IO + chemotherapy,206.87,1,2,0
+OT-0114,69,Male,Current,2,IO monotherapy,17.24,1,1,0
+OT-0115,78,Female,Former,0,IO + chemotherapy,13.67,1,1,0
+OT-0116,72,Male,Current,1,IO + chemotherapy,37.91,1,2,0
+OT-0117,76,Female,Current,1,IO monotherapy,75.39,1,0,0
+OT-0118,59,Male,Current,0,IO monotherapy,123.33,1,1,0
+OT-0119,50,Male,Former,0,IO monotherapy,28.13,1,0,1
+OT-0120,52,Male,Former,0,IO monotherapy,16.59,1,0,0
+OT-0121,68,Female,Former,0,IO monotherapy,249.02,1,1,0
+OT-0122,64,Male,Former,0,IO + chemotherapy,63.43,1,1,1
+OT-0123,45,Male,Former,1,IO + chemotherapy,579.15,1,2,0
+OT-0124,50,Female,Former,1,IO monotherapy,147.99,1,1,0
+OT-0125,83,Female,Never,0,IO + chemotherapy,271.08,0,0,0
+OT-0126,73,Male,Current,0,IO + chemotherapy,342.04,0,3,0
+OT-0127,74,Female,Former,0,IO monotherapy,50.41,1,1,0
+OT-0128,50,Male,Current,1,IO + chemotherapy,267.76,1,0,1
+OT-0129,44,Female,Former,0,IO + chemotherapy,62.97,1,3,0
+OT-0130,54,Male,Never,1,IO + chemotherapy,34.3,1,2,0
+OT-0131,78,Male,Current,0,IO + chemotherapy,435.24,0,0,0
+OT-0132,63,Female,Current,0,IO + chemotherapy,7.24,1,2,1
+OT-0133,75,Female,Former,2,IO monotherapy,419.53,1,0,0
+OT-0134,62,Female,Current,0,IO + chemotherapy,212.98,0,4,1
+OT-0135,63,Male,Former,0,IO + chemotherapy,338.21,0,4,0
+OT-0136,67,Male,Current,0,IO monotherapy,199.97,1,0,0
+OT-0137,83,Female,Former,2,IO + chemotherapy,301.86,0,1,0
+OT-0138,60,Male,Former,1,IO monotherapy,108.55,1,0,0
+OT-0139,67,Male,Former,1,IO monotherapy,162.34,1,1,0
+OT-0140,81,Female,Never,2,IO monotherapy,149.88,1,4,0
+OT-0141,58,Male,Former,0,IO + chemotherapy,194.82,1,0,0
+OT-0142,78,Female,Former,2,IO monotherapy,341.33,0,1,0
+OT-0143,65,Male,Former,0,IO monotherapy,291.24,0,0,0
+OT-0144,79,Female,Current,1,IO monotherapy,29.69,1,0,0
+OT-0145,62,Female,Former,1,IO + chemotherapy,108.36,1,4,0
+OT-0146,69,Female,Former,1,IO + chemotherapy,57.4,1,3,0
+OT-0147,55,Female,Former,2,IO monotherapy,11.4,1,0,0
+OT-0148,69,Female,Former,0,IO monotherapy,125.08,1,1,0
+OT-0149,56,Male,Never,2,IO + chemotherapy,69.16,1,1,0
+OT-0150,68,Female,Former,1,IO monotherapy,4.27,1,0,0
+OT-0151,75,Male,Never,1,IO + chemotherapy,186.15,1,0,0
+OT-0152,60,Female,Never,2,IO monotherapy,10.45,1,3,0
+OT-0153,60,Female,Former,0,IO + chemotherapy,194.91,1,1,0
+OT-0154,55,Male,Never,2,IO monotherapy,55.54,1,1,0
+OT-0155,73,Female,Current,1,IO monotherapy,197.12,0,3,0
+OT-0156,67,Female,Former,1,IO + chemotherapy,55.41,1,1,0
+OT-0157,64,Male,Never,0,IO monotherapy,470.05,0,0,1
+OT-0158,43,Female,Former,1,IO + chemotherapy,18.87,1,2,1
+OT-0159,46,Male,Never,1,IO + chemotherapy,232.08,0,2,0
+OT-0160,42,Female,Former,1,IO + chemotherapy,50.0,1,0,0
+OT-0161,78,Male,Never,0,IO + chemotherapy,67.23,1,0,0
+OT-0162,78,Female,Current,0,IO + chemotherapy,232.63,1,4,0
+OT-0163,44,Female,Former,1,IO monotherapy,352.78,1,0,0
+OT-0164,43,Male,Former,0,IO monotherapy,614.34,0,1,0
+OT-0165,75,Male,Never,1,IO monotherapy,159.77,1,2,0
+OT-0166,64,Male,Former,2,IO + chemotherapy,65.33,1,1,0
+OT-0167,55,Female,Former,0,IO monotherapy,205.43,1,1,0
+OT-0168,68,Female,Former,0,IO monotherapy,210.65,0,0,0
+OT-0169,52,Male,Current,1,IO monotherapy,216.84,1,0,0
+OT-0170,50,Female,Never,0,IO monotherapy,415.78,0,2,0
+OT-0171,57,Female,Never,1,IO monotherapy,68.14,1,1,0
+OT-0172,80,Female,Former,1,IO monotherapy,158.66,1,1,0
+OT-0173,74,Male,Former,1,IO + chemotherapy,337.59,1,0,1
+OT-0174,50,Female,Current,1,IO + chemotherapy,386.05,0,1,0
+OT-0175,66,Female,Current,1,IO + chemotherapy,99.04,1,0,0
+OT-0176,80,Female,Current,1,IO monotherapy,123.08,1,2,0
+OT-0177,82,Female,Never,0,IO + chemotherapy,137.98,1,2,0
+OT-0178,74,Female,Former,1,IO monotherapy,280.74,0,0,0
+OT-0179,47,Female,Former,1,IO + chemotherapy,513.42,0,3,0
+OT-0180,52,Female,Former,1,IO + chemotherapy,482.72,0,0,0
+OT-0181,51,Female,Former,1,IO + chemotherapy,3.8,1,2,0
+OT-0182,48,Male,Former,0,IO monotherapy,85.03,1,1,0
+OT-0183,49,Male,Former,0,IO monotherapy,10.99,1,2,0
+OT-0184,55,Female,Current,0,IO + chemotherapy,87.65,1,2,0
+OT-0185,65,Female,Former,0,IO monotherapy,215.25,0,1,0
+OT-0186,59,Female,Current,2,IO monotherapy,33.61,1,0,0
+OT-0187,60,Female,Former,0,IO monotherapy,218.5,0,1,0
+OT-0188,52,Female,Never,1,IO monotherapy,9.67,1,2,0
+OT-0189,48,Male,Former,0,IO monotherapy,24.34,1,1,0
+OT-0190,84,Female,Former,0,IO monotherapy,10.51,1,1,0
+OT-0191,67,Male,Former,1,IO + chemotherapy,392.91,1,0,0
+OT-0192,51,Female,Never,0,IO + chemotherapy,66.48,1,2,0
+OT-0193,76,Female,Former,1,IO + chemotherapy,370.24,1,0,0
+OT-0194,77,Female,Current,2,IO monotherapy,293.29,1,0,0
+OT-0195,83,Female,Former,1,IO + chemotherapy,311.73,1,1,0
+OT-0196,48,Female,Former,0,IO monotherapy,19.13,1,1,0
+OT-0197,69,Female,Former,1,IO monotherapy,1.31,1,0,0
+OT-0198,84,Female,Former,0,IO monotherapy,244.31,0,2,0
+OT-0199,76,Male,Former,2,IO monotherapy,8.37,1,0,0
+OT-0200,51,Male,Never,1,IO + chemotherapy,271.06,1,2,0
+OT-0201,80,Female,Former,0,IO monotherapy,187.91,0,0,0
+OT-0202,60,Male,Former,0,IO + chemotherapy,295.74,1,1,0
+OT-0203,63,Female,Former,0,IO monotherapy,286.25,1,0,0
+OT-0204,66,Female,Never,0,IO + chemotherapy,149.83,1,0,0
+OT-0205,75,Female,Current,2,IO monotherapy,92.37,1,2,0
+OT-0206,47,Female,Former,1,IO monotherapy,5.92,1,1,1
+OT-0207,65,Male,Former,2,IO + chemotherapy,21.39,1,4,0
+OT-0208,77,Male,Never,0,IO + chemotherapy,21.75,1,1,0
+OT-0209,65,Male,Former,1,IO monotherapy,106.4,1,0,0
+OT-0210,53,Male,Former,0,IO + chemotherapy,385.32,0,1,0
+OT-0211,44,Male,Former,1,IO monotherapy,27.19,1,0,0
+OT-0212,65,Female,Former,0,IO + chemotherapy,201.65,0,3,0
+OT-0213,72,Female,Former,0,IO + chemotherapy,368.77,1,4,0
+OT-0214,65,Female,Former,1,IO monotherapy,159.96,1,1,0
+OT-0215,84,Male,Current,0,IO + chemotherapy,522.95,0,2,0
+OT-0216,67,Female,Former,1,IO monotherapy,66.66,1,1,0
+OT-0217,63,Male,Former,1,IO monotherapy,419.37,1,2,0
+OT-0218,44,Male,Current,0,IO monotherapy,124.4,1,1,0
+OT-0219,66,Female,Current,2,IO monotherapy,15.73,1,0,0
+OT-0220,49,Female,Former,1,IO + chemotherapy,51.55,1,3,0
+OT-0221,73,Male,Current,1,IO monotherapy,225.0,1,2,0
+OT-0222,48,Female,Former,1,IO monotherapy,418.62,0,2,0
+OT-0223,80,Female,Former,1,IO + chemotherapy,103.98,1,0,0
+OT-0224,54,Female,Current,1,IO monotherapy,121.43,1,0,1
+OT-0225,60,Male,Former,1,IO + chemotherapy,116.7,1,1,0
+OT-0226,48,Female,Former,1,IO monotherapy,51.74,1,1,0
+OT-0227,51,Male,Former,0,IO + chemotherapy,189.94,1,0,0
+OT-0228,81,Female,Former,0,IO + chemotherapy,16.82,1,3,1
+OT-0229,54,Male,Never,1,IO + chemotherapy,439.62,0,1,0
+OT-0230,64,Male,Current,0,IO monotherapy,515.84,0,0,0
+OT-0231,84,Female,Former,0,IO monotherapy,309.08,0,1,0
+OT-0232,68,Male,Former,0,IO + chemotherapy,276.46,1,1,0
+OT-0233,43,Female,Former,1,IO monotherapy,105.16,1,1,1
+OT-0234,57,Female,Former,0,IO + chemotherapy,76.37,1,2,0
+OT-0235,58,Male,Former,1,IO monotherapy,48.42,1,0,0
+OT-0236,53,Female,Current,1,IO + chemotherapy,240.72,1,0,0
+OT-0237,52,Male,Former,1,IO + chemotherapy,7.8,1,2,1
+OT-0238,63,Male,Former,0,IO monotherapy,251.82,1,1,0
+OT-0239,58,Female,Former,1,IO monotherapy,150.34,1,0,0
+OT-0240,54,Female,Former,1,IO + chemotherapy,430.55,1,1,0
+OT-0241,59,Male,Never,1,IO monotherapy,320.7,0,1,0
+OT-0242,56,Female,Former,1,IO + chemotherapy,221.26,1,1,0
+OT-0243,51,Female,Former,0,IO monotherapy,16.82,1,1,0
+OT-0244,61,Female,Former,2,IO + chemotherapy,18.89,1,3,1
+OT-0245,82,Female,Current,0,IO + chemotherapy,248.55,1,1,0
+OT-0246,63,Male,Former,1,IO monotherapy,158.81,1,1,0
+OT-0247,67,Female,Former,1,IO + chemotherapy,185.05,0,3,0
+OT-0248,84,Male,Former,0,IO monotherapy,92.05,1,0,0
+OT-0249,68,Male,Never,1,IO + chemotherapy,197.59,1,1,0
+OT-0250,51,Male,Current,0,IO monotherapy,4.39,1,0,0
+OT-0251,59,Male,Former,1,IO monotherapy,379.74,0,3,0
+OT-0252,62,Male,Never,1,IO monotherapy,118.06,1,1,0
+OT-0253,62,Female,Former,0,IO monotherapy,111.21,1,1,0
+OT-0254,48,Female,Current,0,IO monotherapy,239.54,1,3,0
+OT-0255,46,Male,Former,1,IO + chemotherapy,264.26,1,1,0
+OT-0256,57,Female,Former,0,IO monotherapy,244.81,0,1,0
+OT-0257,81,Male,Former,1,IO + chemotherapy,488.28,0,0,0
+OT-0258,72,Female,Former,1,IO monotherapy,112.69,1,1,0
+OT-0259,78,Male,Current,1,IO monotherapy,455.86,1,1,0
+OT-0260,49,Male,Never,0,IO + chemotherapy,237.15,1,1,1
+OT-0261,59,Female,Never,1,IO + chemotherapy,523.74,0,0,0
+OT-0262,66,Male,Former,2,IO monotherapy,62.1,1,1,0
+OT-0263,60,Female,Current,0,IO monotherapy,47.27,1,1,0
+OT-0264,59,Female,Former,0,IO + chemotherapy,220.77,0,0,0
+OT-0265,57,Male,Never,0,IO + chemotherapy,227.03,1,1,0
+OT-0266,44,Male,Current,1,IO + chemotherapy,79.07,1,2,0
+OT-0267,78,Male,Former,1,IO monotherapy,15.37,1,1,0
+OT-0268,82,Female,Current,1,IO monotherapy,25.84,1,1,0
+OT-0269,45,Female,Former,1,IO + chemotherapy,222.21,1,4,0
+OT-0270,59,Female,Former,0,IO + chemotherapy,233.27,1,4,0
+OT-0271,64,Male,Former,0,IO monotherapy,196.84,1,3,0
+OT-0272,75,Female,Former,0,IO monotherapy,199.74,1,1,0
+OT-0273,84,Male,Former,1,IO monotherapy,16.58,1,1,0
+OT-0274,59,Male,Former,1,IO + chemotherapy,491.24,0,0,0
+OT-0275,74,Female,Current,1,IO monotherapy,234.18,0,1,0
+OT-0276,82,Male,Former,1,IO monotherapy,189.54,1,2,0
+OT-0277,77,Female,Former,0,IO monotherapy,31.82,1,1,0
+OT-0278,54,Female,Former,0,IO + chemotherapy,387.99,0,2,1
+OT-0279,77,Female,Former,0,IO monotherapy,478.61,0,2,0
+OT-0280,59,Male,Former,2,IO monotherapy,53.21,1,2,0
+OT-0281,42,Male,Former,1,IO monotherapy,294.93,0,0,0
+OT-0282,74,Male,Former,1,IO monotherapy,139.12,1,1,0
+OT-0283,77,Male,Never,0,IO + chemotherapy,454.7,0,0,0
+OT-0284,56,Male,Former,0,IO monotherapy,424.08,0,1,0
+OT-0285,61,Male,Former,1,IO monotherapy,440.58,0,2,0
+OT-0286,57,Male,Current,1,IO + chemotherapy,143.6,1,1,0
+OT-0287,47,Female,Former,2,IO monotherapy,26.33,1,2,0
+OT-0288,84,Female,Former,1,IO + chemotherapy,36.24,1,2,0
+OT-0289,42,Male,Former,1,IO + chemotherapy,350.83,0,1,0
+OT-0290,65,Male,Former,1,IO monotherapy,145.73,1,4,1
+OT-0291,42,Male,Never,2,IO + chemotherapy,81.68,1,2,0
+OT-0292,71,Male,Current,1,IO monotherapy,56.07,1,2,1
+OT-0293,80,Male,Current,1,IO + chemotherapy,8.77,1,4,0
+OT-0294,69,Male,Former,2,IO monotherapy,129.03,1,1,0
+OT-0295,68,Male,Former,0,IO + chemotherapy,577.37,0,3,0
+OT-0296,77,Female,Never,1,IO + chemotherapy,198.01,1,2,0
+OT-0297,83,Male,Former,0,IO + chemotherapy,99.59,1,2,0
+OT-0298,79,Male,Former,1,IO monotherapy,203.78,1,0,0
+OT-0299,51,Male,Former,1,IO monotherapy,115.66,1,3,0
+OT-0300,66,Male,Never,1,IO monotherapy,285.76,0,2,0
+OT-0301,77,Female,Former,1,IO monotherapy,119.93,1,0,0
+OT-0302,54,Female,Former,1,IO + chemotherapy,85.1,1,2,0
+OT-0303,71,Male,Former,0,IO monotherapy,306.3,0,1,0
+OT-0304,42,Male,Former,0,IO + chemotherapy,135.54,1,3,1
+OT-0305,79,Female,Former,0,IO + chemotherapy,86.23,1,2,0
+OT-0306,68,Female,Former,1,IO monotherapy,283.81,0,1,0
+OT-0307,73,Male,Current,1,IO monotherapy,97.57,1,0,0
+OT-0308,77,Female,Former,0,IO + chemotherapy,123.05,1,2,0
+OT-0309,51,Male,Never,1,IO monotherapy,220.36,1,3,1
+OT-0310,61,Female,Former,1,IO monotherapy,157.66,1,2,0
+OT-0311,78,Female,Former,1,IO + chemotherapy,39.25,1,1,0
+OT-0312,49,Male,Former,1,IO + chemotherapy,264.55,0,1,1
+OT-0313,77,Male,Former,0,IO monotherapy,15.85,1,2,0
+OT-0314,54,Male,Never,1,IO monotherapy,6.84,1,1,0
+OT-0315,66,Male,Former,1,IO monotherapy,52.89,1,0,0
+OT-0316,63,Female,Former,0,IO + chemotherapy,59.7,1,3,0
+OT-0317,71,Male,Former,2,IO + chemotherapy,117.41,1,0,0
+OT-0318,77,Male,Never,1,IO + chemotherapy,500.77,0,1,0
+OT-0319,57,Male,Former,1,IO + chemotherapy,281.85,0,3,0
+OT-0320,49,Female,Former,1,IO + chemotherapy,74.12,1,2,1
+OT-0321,60,Male,Former,2,IO monotherapy,25.78,1,0,1
+OT-0322,68,Female,Former,0,IO monotherapy,362.07,0,0,0
+OT-0323,74,Male,Never,1,IO + chemotherapy,0.68,1,2,0
+OT-0324,74,Male,Never,1,IO + chemotherapy,235.37,1,2,0
+OT-0325,56,Female,Former,0,IO + chemotherapy,58.39,1,3,0
+OT-0326,82,Male,Former,0,IO monotherapy,216.23,1,0,0
+OT-0327,45,Male,Former,0,IO monotherapy,280.76,1,2,0
+OT-0328,47,Male,Never,1,IO monotherapy,259.72,1,3,0
+OT-0329,43,Male,Former,1,IO monotherapy,7.2,1,0,0
+OT-0330,81,Male,Former,1,IO + chemotherapy,47.64,1,3,0
+OT-0331,49,Female,Former,0,IO + chemotherapy,255.65,0,1,0
+OT-0332,67,Male,Former,0,IO monotherapy,29.18,1,1,1
+OT-0333,76,Male,Former,1,IO monotherapy,102.19,1,2,0
+OT-0334,74,Female,Former,1,IO + chemotherapy,402.96,0,3,0
+OT-0335,82,Female,Former,2,IO monotherapy,2.16,1,2,0
+OT-0336,44,Female,Former,1,IO + chemotherapy,65.35,1,2,0
+OT-0337,59,Male,Never,2,IO + chemotherapy,236.41,1,4,0
+OT-0338,63,Female,Former,1,IO monotherapy,26.84,1,2,0
+OT-0339,71,Male,Former,2,IO monotherapy,133.1,1,0,0
+OT-0340,68,Male,Current,1,IO + chemotherapy,536.13,0,2,0
+OT-0341,66,Female,Former,0,IO + chemotherapy,468.79,1,2,0
+OT-0342,55,Male,Former,0,IO monotherapy,550.15,0,4,0
+OT-0343,46,Male,Former,1,IO + chemotherapy,64.33,1,1,0
+OT-0344,60,Male,Former,0,IO + chemotherapy,476.58,0,2,0
+OT-0345,53,Male,Former,0,IO + chemotherapy,252.26,0,1,0
+OT-0346,65,Female,Current,2,IO monotherapy,63.31,1,1,0
+OT-0347,76,Female,Former,0,IO + chemotherapy,520.45,0,2,0
+OT-0348,65,Female,Never,2,IO + chemotherapy,20.21,1,3,0
+OT-0349,67,Female,Former,1,IO monotherapy,243.65,1,2,0
+OT-0350,43,Male,Former,1,IO monotherapy,40.05,1,1,0
+OT-0351,69,Female,Never,1,IO + chemotherapy,168.98,1,3,0
+OT-0352,60,Male,Former,0,IO monotherapy,93.99,1,0,0
+OT-0353,47,Male,Never,1,IO monotherapy,147.3,1,1,0
+OT-0354,51,Female,Former,0,IO monotherapy,429.81,0,2,0
+OT-0355,75,Male,Former,2,IO + chemotherapy,194.35,1,1,1
+OT-0356,81,Female,Former,0,IO + chemotherapy,50.8,1,2,1
+OT-0357,63,Male,Current,0,IO monotherapy,517.49,1,0,0
+OT-0358,83,Female,Former,1,IO + chemotherapy,318.19,1,2,0
+OT-0359,49,Female,Current,1,IO monotherapy,386.82,1,0,0
+OT-0360,54,Female,Former,1,IO + chemotherapy,26.68,1,1,0
